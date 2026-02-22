@@ -1,0 +1,35 @@
+ext {
+	mendixJavaVersion = 21
+	mendixInstallDir = "C:/Program Files/Mendix/11.7.0"
+	projectName = "CadastroUsuario"
+	projectSafeName = "CadastroUsuario_2"
+	mendixProjectDir = "C:/Users/viver colégio e curs/Mendix/CadastroUsuario_2"
+	deploymentDir = "C:/Users/viver colégio e curs/Mendix/CadastroUsuario_2/deployment"
+	dataSnapshotFile = "C:/Users/viver colégio e curs/Mendix/CadastroUsuario_2/data-snapshot.zip"
+	dataDir = "C:/Users/viver colégio e curs/Mendix/CadastroUsuario_2/deployment/data"
+	extractDataSnapshot = false
+	templatesDir = "C:/Program Files/Mendix/11.7.0/modeler/runtemplates"
+	runDir = "run"
+	compileTargetDir = "run/bin"
+	deploymentDirName = "deployment"
+	modelDirName = "model"
+	resourcesDirName = "resources"
+	javaSourceDirName = "javasource"
+	libDirName = "lib"
+	userlibDirName = "userlib"
+	vendorlibDirName = "vendorlib"
+	generateFullDebugInfo = false
+	excludedRunTemplatesFiles = [
+		"**/*.template"
+	]
+	excludedJavaActions = []
+	publicApiJars = [
+		"runtime/bundles/com.mendix.json.jar",
+		"runtime/bundles/com.mendix.logging-api.jar",
+		"runtime/bundles/com.mendix.public-api.jar",
+		"runtime/bundles/org.eclipse.jetty.toolchain.jetty-servlet-api.jar",
+		"runtime/bundles/org.eclipse.jetty.toolchain.jetty-javax-websocket-api.jar"
+	]
+	excludedJars = []
+	protectedModules = []
+}

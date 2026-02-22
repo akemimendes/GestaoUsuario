@@ -1,0 +1,1 @@
+"C:/Program Files/Mendix/11.7.0\modeler\tools\node\win-x64\node.exe" "C:/Program Files/Mendix/11.7.0\modeler\tools\node\node_modules\rollup\dist\bin\rollup" -c -w

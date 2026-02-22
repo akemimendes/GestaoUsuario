@@ -1,0 +1,1 @@
+[rtlauncher:container$] INFO Container start took 60523. Ready to accept admin requests.

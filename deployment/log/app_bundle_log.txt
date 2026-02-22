@@ -1,0 +1,293 @@
+2026-02-16T18:20:25.725Z INFO Build started
+2026-02-16T18:20:26.067Z INFO Bundling started
+2026-02-16T18:21:41.154Z INFO Bundling finished in 75103 milliseconds
+2026-02-16T18:21:41.556Z INFO Build stopped
+2026-02-16T18:45:11.979Z INFO Build started
+2026-02-16T18:45:12.796Z INFO Bundling started
+2026-02-16T18:46:01.891Z INFO Bundling finished in 49089 milliseconds
+2026-02-16T18:46:01.892Z INFO Build stopped
+2026-02-16T19:08:27.073Z INFO Build started
+2026-02-16T19:08:28.376Z INFO Bundling started
+2026-02-16T19:09:35.586Z INFO Bundling finished in 67198 milliseconds
+2026-02-16T19:09:35.587Z INFO Build stopped
+2026-02-16T19:31:09.591Z INFO Build started
+2026-02-16T19:31:09.863Z INFO Bundling started
+2026-02-16T19:32:23.944Z INFO Bundling finished in 74092 milliseconds
+2026-02-16T19:32:23.945Z INFO Build stopped
+2026-02-16T19:37:14.768Z INFO Build started
+2026-02-16T19:37:15.138Z INFO Bundling started
+2026-02-16T19:38:28.341Z INFO Bundling finished in 73096 milliseconds
+2026-02-16T19:38:28.394Z INFO Build stopped
+2026-02-16T20:01:04.714Z INFO Build started
+2026-02-16T20:01:06.131Z INFO Bundling started
+2026-02-16T20:02:26.424Z INFO Bundling finished in 80330 milliseconds
+2026-02-16T20:02:26.425Z INFO Build stopped
+2026-02-16T21:16:45.489Z INFO Build started
+2026-02-16T21:16:45.924Z INFO Bundling started
+2026-02-16T21:17:55.954Z ERROR Bundling failed
+(plugin rollup-plugin-mendix-serviceworker) Error: EBUSY: resource busy or locked, open 'C:\Users\viver colégio e curs\Mendix\CadastroUsuario_2\deployment\web\fonts\dropdown-sort.woff'
+    at async open (node:internal/fs/promises:642:25)
+    at async Object.readFile (node:internal/fs/promises:1279:14)
+    at async generateCacheEntry (file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/rollup-plugin-mendix-serviceworker.mjs:80:23)
+    at async Promise.all (index 60)
+    at async Object.writeBundle (file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/rollup-plugin-mendix-serviceworker.mjs:16:26)
+    at async Promise.all (index 0)
+    at async PluginDriver.hookParallel (file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/node_modules/rollup/dist/es/shared/node-entry.js:22361:9)
+    at async file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/node_modules/rollup/dist/es/shared/node-entry.js:23445:13
+    at async catchUnfinishedHookActions (file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/node_modules/rollup/dist/es/shared/node-entry.js:22805:16)
+    at async Promise.all (index 0)
+    at async Task.run (file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/node_modules/rollup/dist/es/shared/watch.js:9233:17)
+    at async Watcher.run (file:///C:/Program%20Files/Mendix/11.7.0/modeler/tools/node/node_modules/rollup/dist/es/shared/watch.js:9158:13)
+
+
+2026-02-16T21:17:56.360Z INFO Build stopped
+2026-02-16T21:21:10.634Z INFO Build started
+2026-02-16T21:21:10.639Z INFO Bundling started
+2026-02-16T21:22:08.144Z INFO Bundling finished in 57504 milliseconds
+2026-02-16T21:22:08.144Z INFO Build stopped
+2026-02-16T22:01:30.773Z INFO Build started
+2026-02-16T22:01:30.779Z INFO Bundling started
+2026-02-16T22:02:21.951Z INFO Bundling finished in 51173 milliseconds
+2026-02-16T22:02:21.952Z INFO Build stopped
+2026-02-16T22:33:39.504Z INFO Build started
+2026-02-16T22:33:40.228Z INFO Bundling started
+2026-02-16T22:34:48.783Z INFO Bundling finished in 68555 milliseconds
+2026-02-16T22:34:49.209Z INFO Build stopped
+2026-02-16T22:47:34.855Z INFO Build started
+2026-02-16T22:47:35.026Z INFO Bundling started
+2026-02-16T22:48:35.272Z INFO Bundling finished in 60249 milliseconds
+2026-02-16T22:48:35.272Z INFO Build stopped
+2026-02-17T00:43:10.668Z INFO Build started
+2026-02-17T00:43:10.672Z INFO Bundling started
+2026-02-17T00:44:17.788Z INFO Bundling finished in 67117 milliseconds
+2026-02-17T00:44:17.789Z INFO Build stopped
+2026-02-17T00:49:37.872Z INFO Build started
+2026-02-17T00:49:37.877Z INFO Bundling started
+2026-02-17T00:50:41.115Z INFO Bundling finished in 63239 milliseconds
+2026-02-17T00:50:41.116Z INFO Build stopped
+2026-02-17T09:38:49.200Z INFO Build started
+2026-02-17T09:38:50.809Z INFO Bundling started
+2026-02-17T09:41:34.178Z INFO Bundling finished in 163370 milliseconds
+2026-02-17T09:41:34.575Z INFO Build stopped
+2026-02-17T10:04:24.360Z INFO Build started
+2026-02-17T10:04:24.725Z INFO Bundling started
+2026-02-17T10:05:58.232Z INFO Bundling finished in 93514 milliseconds
+2026-02-17T10:05:58.990Z INFO Build stopped
+2026-02-17T10:14:41.771Z INFO Build started
+2026-02-17T10:14:42.090Z INFO Bundling started
+2026-02-17T10:16:39.330Z INFO Bundling finished in 117092 milliseconds
+2026-02-17T10:16:39.705Z INFO Build stopped
+2026-02-17T10:30:53.118Z INFO Build started
+2026-02-17T10:30:53.667Z INFO Bundling started
+2026-02-17T10:32:42.800Z INFO Bundling finished in 109118 milliseconds
+2026-02-17T10:32:43.138Z INFO Build stopped
+2026-02-17T10:44:20.282Z INFO Build started
+2026-02-17T10:44:20.924Z INFO Bundling started
+2026-02-17T10:45:38.662Z INFO Bundling finished in 77746 milliseconds
+2026-02-17T10:45:38.919Z INFO Build stopped
+2026-02-17T11:15:42.842Z INFO Build started
+2026-02-17T11:15:43.223Z INFO Bundling started
+2026-02-17T11:16:55.857Z INFO Bundling finished in 72636 milliseconds
+2026-02-17T11:16:56.064Z INFO Build stopped
+2026-02-17T12:21:45.550Z INFO Build started
+2026-02-17T12:21:46.170Z INFO Bundling started
+2026-02-17T12:23:25.197Z INFO Bundling finished in 99069 milliseconds
+2026-02-17T12:23:25.381Z INFO Build stopped
+2026-02-17T12:38:07.300Z INFO Build started
+2026-02-17T12:38:07.730Z INFO Bundling started
+2026-02-17T12:39:16.040Z INFO Bundling finished in 68312 milliseconds
+2026-02-17T12:39:16.615Z INFO Build stopped
+2026-02-17T19:38:18.177Z INFO Build started
+2026-02-17T19:38:18.933Z INFO Bundling started
+2026-02-17T19:47:07.017Z INFO Build started
+2026-02-17T19:47:07.734Z INFO Bundling started
+2026-02-17T19:48:59.701Z INFO Bundling finished in 111976 milliseconds
+2026-02-17T19:48:59.702Z INFO Build stopped
+2026-02-17T20:12:04.566Z INFO Build started
+2026-02-17T20:12:05.624Z INFO Bundling started
+2026-02-17T20:13:23.602Z INFO Bundling finished in 77954 milliseconds
+2026-02-17T20:13:23.602Z INFO Build stopped
+2026-02-18T13:30:02.521Z INFO Build started
+2026-02-18T13:30:03.433Z INFO Bundling started
+2026-02-18T13:31:16.795Z INFO Bundling finished in 73372 milliseconds
+2026-02-18T13:31:16.889Z INFO Build stopped
+2026-02-18T15:54:19.023Z INFO Build started
+2026-02-18T15:54:20.194Z INFO Bundling started
+2026-02-18T15:55:22.009Z INFO Bundling finished in 61898 milliseconds
+2026-02-18T15:55:22.287Z INFO Build stopped
+2026-02-18T15:59:32.142Z INFO Build started
+2026-02-18T15:59:32.338Z INFO Bundling started
+2026-02-18T16:00:26.215Z INFO Bundling finished in 53856 milliseconds
+2026-02-18T16:00:26.217Z INFO Build stopped
+2026-02-18T16:07:20.218Z INFO Build started
+2026-02-18T16:07:20.223Z INFO Bundling started
+2026-02-18T16:08:09.181Z INFO Bundling finished in 48913 milliseconds
+2026-02-18T16:08:09.597Z INFO Build stopped
+2026-02-18T22:28:33.168Z INFO Build started
+2026-02-18T22:28:33.610Z INFO Bundling started
+2026-02-18T22:29:20.889Z INFO Bundling finished in 47290 milliseconds
+2026-02-18T22:29:20.890Z INFO Build stopped
+2026-02-19T11:36:30.039Z INFO Build started
+2026-02-19T11:36:30.044Z INFO Bundling started
+2026-02-19T11:38:23.412Z INFO Bundling finished in 113369 milliseconds
+2026-02-19T11:38:23.774Z INFO Build stopped
+2026-02-19T11:44:06.467Z INFO Build started
+2026-02-19T11:44:06.471Z INFO Bundling started
+2026-02-19T11:44:57.109Z INFO Bundling finished in 50638 milliseconds
+2026-02-19T11:44:57.110Z INFO Build stopped
+2026-02-19T12:31:05.384Z INFO Build started
+2026-02-19T12:31:06.031Z INFO Bundling started
+2026-02-19T12:32:08.676Z INFO Bundling finished in 62646 milliseconds
+2026-02-19T12:32:08.989Z INFO Build stopped
+2026-02-19T12:38:39.160Z INFO Build started
+2026-02-19T12:38:39.165Z INFO Bundling started
+2026-02-19T12:39:45.550Z INFO Bundling finished in 66385 milliseconds
+2026-02-19T12:39:45.907Z INFO Build stopped
+2026-02-19T13:14:55.084Z INFO Build started
+2026-02-19T13:14:55.577Z INFO Bundling started
+2026-02-19T13:15:44.487Z INFO Bundling finished in 48911 milliseconds
+2026-02-19T13:15:44.488Z INFO Build stopped
+2026-02-19T14:41:38.364Z INFO Build started
+2026-02-19T14:41:38.446Z INFO Bundling started
+2026-02-19T14:42:44.230Z INFO Bundling finished in 65791 milliseconds
+2026-02-19T14:42:44.401Z INFO Build stopped
+2026-02-19T15:04:58.908Z INFO Build started
+2026-02-19T15:04:58.912Z INFO Bundling started
+2026-02-19T15:06:13.272Z INFO Bundling finished in 74320 milliseconds
+2026-02-19T15:06:13.272Z INFO Build stopped
+2026-02-19T15:34:46.433Z INFO Build started
+2026-02-19T15:34:47.167Z INFO Bundling started
+2026-02-19T15:36:11.072Z INFO Bundling finished in 83910 milliseconds
+2026-02-19T15:36:11.530Z INFO Build stopped
+2026-02-20T01:21:20.442Z INFO Build started
+2026-02-20T01:21:20.768Z INFO Bundling started
+2026-02-20T01:22:44.768Z INFO Bundling finished in 83866 milliseconds
+2026-02-20T01:22:45.272Z INFO Build stopped
+2026-02-20T09:02:02.264Z INFO Build started
+2026-02-20T09:02:02.647Z INFO Bundling started
+2026-02-20T09:03:33.340Z INFO Bundling finished in 90695 milliseconds
+2026-02-20T09:03:33.560Z INFO Build stopped
+2026-02-20T15:04:09.592Z INFO Build started
+2026-02-20T15:04:09.944Z INFO Bundling started
+2026-02-20T15:07:04.646Z INFO Build started
+2026-02-20T15:07:05.440Z INFO Bundling started
+2026-02-20T15:08:54.995Z INFO Bundling finished in 109169 milliseconds
+2026-02-20T15:08:54.997Z INFO Build stopped
+2026-02-20T21:03:22.310Z INFO Build started
+2026-02-20T21:03:22.879Z INFO Bundling started
+2026-02-20T21:06:09.222Z INFO Build started
+2026-02-20T21:06:09.229Z INFO Bundling started
+2026-02-20T21:07:43.611Z INFO Bundling finished in 94383 milliseconds
+2026-02-20T21:07:43.612Z INFO Build stopped
+2026-02-20T22:21:44.177Z INFO Build started
+2026-02-20T22:21:45.486Z INFO Bundling started
+2026-02-20T22:23:46.526Z INFO Bundling finished in 121279 milliseconds
+2026-02-20T22:23:46.527Z INFO Build stopped
+2026-02-20T22:47:16.741Z INFO Build started
+2026-02-20T22:47:17.839Z INFO Bundling started
+2026-02-20T22:51:09.651Z INFO Build started
+2026-02-20T22:51:10.976Z INFO Bundling started
+2026-02-20T22:52:36.736Z INFO Bundling finished in 85811 milliseconds
+2026-02-20T22:52:36.736Z INFO Build stopped
+2026-02-21T16:47:56.726Z INFO Build started
+2026-02-21T16:47:57.507Z INFO Bundling started
+2026-02-21T16:50:38.281Z INFO Build started
+2026-02-21T16:50:38.295Z INFO Bundling started
+2026-02-21T16:51:51.870Z INFO Bundling finished in 73575 milliseconds
+2026-02-21T16:51:51.871Z INFO Build stopped
+2026-02-21T16:57:56.046Z INFO Build started
+2026-02-21T16:57:56.049Z INFO Bundling started
+2026-02-21T16:58:13.067Z INFO Bundling finished in 17020 milliseconds
+2026-02-21T16:58:13.067Z INFO Build stopped
+2026-02-21T17:05:13.047Z INFO Build started
+2026-02-21T17:05:13.762Z INFO Bundling started
+2026-02-21T17:06:07.984Z INFO Bundling finished in 54223 milliseconds
+2026-02-21T17:06:07.984Z INFO Build stopped
+2026-02-21T22:15:09.151Z INFO Build started
+2026-02-21T22:15:10.006Z INFO Bundling started
+2026-02-21T22:16:29.724Z INFO Bundling finished in 79722 milliseconds
+2026-02-21T22:16:29.844Z INFO Build stopped
+2026-02-21T23:16:34.404Z INFO Build started
+2026-02-21T23:16:37.145Z INFO Bundling started
+2026-02-21T23:18:37.927Z INFO Bundling finished in 122124 milliseconds
+2026-02-21T23:18:37.927Z INFO Build stopped
+2026-02-21T23:43:20.356Z INFO Build started
+2026-02-21T23:43:20.761Z INFO Bundling started
+2026-02-21T23:44:38.192Z INFO Bundling finished in 77431 milliseconds
+2026-02-21T23:44:38.585Z INFO Build stopped
+2026-02-22T00:06:25.207Z INFO Build started
+2026-02-22T00:06:25.285Z INFO Bundling started
+2026-02-22T00:06:57.891Z INFO Bundling finished in 32619 milliseconds
+2026-02-22T00:06:57.891Z INFO Build stopped
+2026-02-22T08:55:00.430Z INFO Build started
+2026-02-22T08:55:00.999Z INFO Bundling started
+2026-02-22T08:56:17.359Z INFO Bundling finished in 76369 milliseconds
+2026-02-22T08:56:17.803Z INFO Build stopped
+2026-02-22T09:30:27.320Z INFO Build started
+2026-02-22T09:30:27.790Z INFO Bundling started
+2026-02-22T09:32:01.022Z INFO Bundling finished in 93135 milliseconds
+2026-02-22T09:32:01.856Z INFO Build stopped
+2026-02-22T09:57:16.350Z INFO Build started
+2026-02-22T09:57:17.140Z INFO Bundling started
+2026-02-22T09:59:09.461Z INFO Bundling finished in 112325 milliseconds
+2026-02-22T09:59:09.909Z INFO Build stopped
+2026-02-22T10:49:32.203Z INFO Build started
+2026-02-22T10:49:32.572Z INFO Bundling started
+2026-02-22T10:50:58.229Z INFO Bundling finished in 85658 milliseconds
+2026-02-22T10:50:58.230Z INFO Build stopped
+2026-02-22T11:10:01.015Z INFO Build started
+2026-02-22T11:10:02.282Z INFO Bundling started
+2026-02-22T11:11:30.801Z INFO Bundling finished in 88564 milliseconds
+2026-02-22T11:11:31.192Z INFO Build stopped
+2026-02-22T12:07:39.606Z INFO Build started
+2026-02-22T12:07:40.096Z INFO Bundling started
+2026-02-22T12:09:37.594Z INFO Bundling finished in 117500 milliseconds
+2026-02-22T12:09:38.096Z INFO Build stopped
+2026-02-22T12:22:04.731Z INFO Build started
+2026-02-22T12:22:04.988Z INFO Bundling started
+2026-02-22T12:23:17.747Z INFO Bundling finished in 72760 milliseconds
+2026-02-22T12:23:17.748Z INFO Build stopped
+2026-02-22T12:49:53.028Z INFO Build started
+2026-02-22T12:49:53.806Z INFO Bundling started
+2026-02-22T12:51:02.294Z INFO Bundling finished in 68506 milliseconds
+2026-02-22T12:51:02.295Z INFO Build stopped
+2026-02-22T18:15:00.807Z INFO Build started
+2026-02-22T18:15:01.368Z INFO Bundling started
+2026-02-22T18:19:02.670Z INFO Build started
+2026-02-22T18:19:03.049Z INFO Bundling started
+2026-02-22T18:20:26.510Z INFO Bundling finished in 83461 milliseconds
+2026-02-22T18:20:26.790Z INFO Build stopped
+2026-02-22T18:36:55.180Z INFO Build started
+2026-02-22T18:36:55.188Z INFO Bundling started
+2026-02-22T18:37:20.521Z INFO Bundling finished in 25336 milliseconds
+2026-02-22T18:37:20.521Z INFO Build stopped
+2026-02-22T18:40:03.687Z INFO Build started
+2026-02-22T18:40:03.688Z INFO Bundling started
+2026-02-22T18:40:14.113Z INFO Bundling finished in 10422 milliseconds
+2026-02-22T18:40:14.113Z INFO Build stopped
+2026-02-22T18:52:11.389Z INFO Build started
+2026-02-22T18:52:11.396Z INFO Bundling started
+2026-02-22T18:53:11.695Z INFO Bundling finished in 60298 milliseconds
+2026-02-22T18:53:11.695Z INFO Build stopped
+2026-02-22T20:43:44.862Z INFO Build started
+2026-02-22T20:43:45.257Z INFO Bundling started
+2026-02-22T20:44:57.509Z INFO Bundling finished in 72268 milliseconds
+2026-02-22T20:44:57.510Z INFO Build stopped
+2026-02-22T21:22:10.051Z INFO Build started
+2026-02-22T21:22:10.354Z INFO Bundling started
+2026-02-22T21:23:00.923Z INFO Bundling finished in 50570 milliseconds
+2026-02-22T21:23:00.924Z INFO Build stopped
+2026-02-22T21:39:14.425Z INFO Build started
+2026-02-22T21:39:14.874Z INFO Bundling started
+2026-02-22T21:40:15.532Z INFO Bundling finished in 60669 milliseconds
+2026-02-22T21:40:15.806Z INFO Build stopped
+2026-02-22T22:05:21.477Z INFO Build started
+2026-02-22T22:05:22.149Z INFO Bundling started
+2026-02-22T22:06:58.766Z INFO Build started
+2026-02-22T22:06:58.773Z INFO Bundling started
+2026-02-22T22:08:11.568Z INFO Bundling finished in 72795 milliseconds
+2026-02-22T22:08:11.569Z INFO Build stopped
+2026-02-22T22:25:13.520Z INFO Build started
+2026-02-22T22:25:13.977Z INFO Bundling started
+2026-02-22T22:26:39.467Z INFO Bundling finished in 85498 milliseconds
+2026-02-22T22:26:39.769Z INFO Build stopped
